@@ -1,0 +1,1719 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Профсоюз ВАТП — надёжный партнёр в защите трудовых прав</title>
+<meta name="description" content="Профсоюз ООО «Верхневолжское АТП» — защита трудовых прав, льготы, путёвки, детский отдых, юридическая помощь сотрудникам предприятия." />
+<meta name="keywords" content="профсоюз, ВАТП, Верхневолжское АТП, трудовые права, льготы, путёвки, детский отдых" />
+<meta property="og:title" content="Профсоюз ВАТП" />
+<meta property="og:description" content="Ваш надёжный партнёр в защите трудовых прав." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ru_RU" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  /* ----------  RESET / BASE ---------- */
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Roboto', Arial, sans-serif;
+    color: #1A3C6E;
+    background: #ffffff;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4, h5 { font-family: 'Montserrat', sans-serif; color: #15315a; margin: 0 0 .5em; line-height: 1.15; text-wrap: balance; }
+  p { margin: 0 0 1em; color: #2c4a78; }
+  a { color: #1A3C6E; text-decoration: none; }
+  a:hover { color: #2a6fdb; }
+  img { max-width: 100%; display: block; }
+  button { font-family: inherit; cursor: pointer; }
+  :root {
+    --primary: #1A3C6E;
+    --primary-deep: #15315a;
+    --primary-bright: #2a6fdb;
+    --bg-soft: #F4F7FB;
+    --bg-hero: linear-gradient(180deg, #DCE9F7 0%, #EAF2FB 60%, #F4F7FB 100%);
+    --border: #d8e2f0;
+    --muted: #6b7e9e;
+    --accent: #2a6fdb;
+    --success: #1f8a5b;
+    --danger: #c33f3f;
+    --warning: #d68a1d;
+    --shadow-sm: 0 2px 6px rgba(26,60,110,.08);
+    --shadow-md: 0 8px 24px rgba(26,60,110,.10);
+    --shadow-lg: 0 16px 40px rgba(26,60,110,.14);
+    --radius: 14px;
+  }
+
+  /* ----------  LAYOUT ---------- */
+  .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+  .page { display: none; }
+  .page.active { display: block; animation: fadeIn .35s ease both; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+  /* ----------  HEADER ---------- */
+  header.site {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(255,255,255,.92);
+    backdrop-filter: saturate(140%) blur(10px);
+    -webkit-backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-row { display: flex; align-items: center; gap: 32px; height: 84px; }
+  .logo { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+  .logo-mark {
+    width: 72px; height: 72px;
+    display: block;
+    flex-shrink: 0;
+  }
+  .logo-mark svg { width: 100%; height: 100%; display: block; }
+  .logo-text { display: none; }
+  @media (min-width: 1100px) { .logo-text { display: block; font-family: 'Montserrat'; font-weight: 700; font-size: 13px; color: var(--primary); line-height: 1.25; } }
+
+  nav.primary { flex: 1; }
+  .nav-list { list-style: none; padding: 0; margin: 0; display: flex; gap: 6px; justify-content: flex-end; align-items: center; flex-wrap: wrap; }
+  .nav-list > li { position: relative; }
+  .nav-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 10px 14px; border-radius: 8px;
+    font-family: 'Montserrat'; font-weight: 700; font-size: 13.5px;
+    color: var(--primary); letter-spacing: .04em;
+    text-transform: uppercase;
+    border: none; background: transparent;
+    transition: background .2s, color .2s;
+  }
+  .nav-link:hover { background: var(--bg-soft); color: var(--primary-bright); }
+  .nav-link.active { color: var(--primary-bright); position: relative; }
+  .nav-link.active::after {
+    content:''; position: absolute; left: 14px; right: 14px; bottom: 2px;
+    height: 2px; background: var(--primary-bright); border-radius: 2px;
+  }
+  .nav-link.cta {
+    background: var(--primary); color: #fff;
+    border-radius: 999px; padding: 10px 18px;
+  }
+  .nav-link.cta:hover { background: var(--primary-bright); color: #fff; }
+  .caret { width: 10px; height: 10px; }
+
+  .submenu {
+    position: absolute; top: calc(100% + 4px); left: 0;
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    box-shadow: var(--shadow-md);
+    min-width: 220px; padding: 8px;
+    opacity: 0; visibility: hidden; transform: translateY(-6px);
+    transition: opacity .18s, transform .18s, visibility .18s;
+    list-style: none;
+  }
+  .has-submenu:hover > .submenu,
+  .has-submenu:focus-within > .submenu { opacity: 1; visibility: visible; transform: none; }
+  .submenu a {
+    display: block; padding: 10px 12px; border-radius: 8px;
+    font-size: 14px; color: var(--primary); font-weight: 500;
+  }
+  .submenu a:hover { background: var(--bg-soft); color: var(--primary-bright); }
+
+  .burger { display: none; background: transparent; border: 0; width: 40px; height: 40px; }
+  .burger svg { width: 26px; height: 26px; color: var(--primary); }
+
+  @media (max-width: 980px) {
+    .burger { display: inline-grid; place-items: center; }
+    nav.primary {
+      position: fixed; inset: 84px 0 0 0; background: #fff;
+      transform: translateX(100%); transition: transform .25s;
+      padding: 16px 24px 40px;
+      overflow-y: auto;
+    }
+    nav.primary.open { transform: none; }
+    .nav-list { flex-direction: column; align-items: stretch; gap: 4px; }
+    .nav-link { width: 100%; justify-content: space-between; padding: 14px 16px; font-size: 15px; }
+    .submenu { position: static; opacity: 1; visibility: visible; transform: none; box-shadow: none; border: 0; padding: 0 0 0 16px; display: none; }
+    .has-submenu.open > .submenu { display: block; }
+    .nav-link.cta { margin-top: 8px; justify-content: center; }
+  }
+
+  /* ----------  HERO ---------- */
+  .hero {
+    position: relative; overflow: hidden;
+    background: var(--bg-hero);
+    padding: 80px 0 100px;
+  }
+  .hero-roads {
+    position: absolute; inset: 0; pointer-events: none; opacity: .55;
+  }
+  .hero-roads svg { width: 100%; height: 100%; }
+  .hero-content { position: relative; z-index: 2; text-align: center; }
+  .hero h1 {
+    font-size: clamp(36px, 5.6vw, 76px);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: .005em;
+    color: var(--primary-deep);
+    margin-bottom: 18px;
+  }
+  .hero .sub {
+    font-size: clamp(18px, 2vw, 24px);
+    color: var(--primary);
+    font-weight: 500;
+    margin-bottom: 36px;
+  }
+  .hero-cta { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 16px 28px; border-radius: 999px;
+    font-family: 'Montserrat'; font-weight: 700; font-size: 14px;
+    text-transform: uppercase; letter-spacing: .06em;
+    border: none; cursor: pointer;
+    transition: transform .15s, box-shadow .2s, background .2s;
+  }
+  .btn-primary { background: var(--primary); color: #fff; box-shadow: 0 8px 20px rgba(26,60,110,.25); }
+  .btn-primary:hover { background: var(--primary-bright); color: #fff; transform: translateY(-2px); box-shadow: 0 12px 26px rgba(42,111,219,.32); }
+  .btn-ghost { background: #fff; color: var(--primary); border: 1.5px solid var(--primary); }
+  .btn-ghost:hover { background: var(--primary); color: #fff; transform: translateY(-2px); }
+  .btn-sm { padding: 10px 18px; font-size: 12px; }
+
+  .hero-illu {
+    margin-top: 56px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
+    align-items: end;
+  }
+  @media (max-width: 760px) { .hero-illu { grid-template-columns: 1fr; } }
+  .illu-slot {
+    position: relative;
+    aspect-ratio: 16 / 11;
+    border-radius: 999px 999px 60px 60px / 60% 60% 40px 40px;
+    background:
+      repeating-linear-gradient(135deg, rgba(42,111,219,.08) 0 14px, rgba(42,111,219,.14) 14px 28px),
+      #cfe0f3;
+    display: grid; place-items: center;
+    overflow: hidden;
+  }
+  .illu-slot.right {
+    border-radius: 60px 60px 999px 999px / 40px 40px 60% 60%;
+    background:
+      repeating-linear-gradient(45deg, rgba(255,200,150,.18) 0 14px, rgba(255,200,150,.30) 14px 28px),
+      #f7e6d0;
+  }
+  .illu-slot .label {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 13px; color: rgba(26,60,110,.7);
+    background: rgba(255,255,255,.85);
+    padding: 8px 14px; border-radius: 8px;
+    border: 1px dashed rgba(26,60,110,.35);
+    text-align: center;
+  }
+
+  /* ----------  SECTIONS ---------- */
+  section.block { padding: 80px 0; }
+  section.block.alt { background: var(--bg-soft); }
+  .section-head { margin-bottom: 40px; }
+  .section-head h2 {
+    font-size: clamp(28px, 3.4vw, 44px);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .01em;
+  }
+  .section-head p { font-size: 17px; max-width: 720px; color: var(--muted); }
+  .eyebrow {
+    display: inline-block; padding: 6px 12px; border-radius: 999px;
+    background: rgba(42,111,219,.12); color: var(--primary-bright);
+    font-family: 'Montserrat'; font-weight: 700; font-size: 12px;
+    text-transform: uppercase; letter-spacing: .12em; margin-bottom: 14px;
+  }
+
+  /* ----------  CARDS ---------- */
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 24px; }
+  .card {
+    background: #fff; border: 1px solid var(--border);
+    border-radius: var(--radius); overflow: hidden;
+    transition: transform .25s, box-shadow .25s, border-color .25s;
+    display: flex; flex-direction: column;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: rgba(42,111,219,.4); }
+  .card-media {
+    aspect-ratio: 16 / 10;
+    background:
+      repeating-linear-gradient(135deg, rgba(42,111,219,.06) 0 12px, rgba(42,111,219,.12) 12px 24px),
+      #d9e4f3;
+    position: relative; display: grid; place-items: center;
+  }
+  .card-media .label {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-size: 11px; color: rgba(26,60,110,.7);
+    background: rgba(255,255,255,.85); padding: 6px 10px; border-radius: 6px;
+    border: 1px dashed rgba(26,60,110,.3);
+  }
+  .card-media.sport { background: repeating-linear-gradient(135deg, rgba(31,138,91,.08) 0 12px, rgba(31,138,91,.16) 12px 24px), #d4ecdc; }
+  .card-media.culture { background: repeating-linear-gradient(135deg, rgba(167,84,189,.07) 0 12px, rgba(167,84,189,.14) 12px 24px), #e7d5ef; }
+  .card-media.edu { background: repeating-linear-gradient(135deg, rgba(214,138,29,.08) 0 12px, rgba(214,138,29,.16) 12px 24px), #f3e2c5; }
+  .card-media.social { background: repeating-linear-gradient(135deg, rgba(195,63,63,.06) 0 12px, rgba(195,63,63,.12) 12px 24px), #f3d7d7; }
+  .card-media.kids { background: repeating-linear-gradient(135deg, rgba(42,111,219,.08) 0 12px, rgba(42,111,219,.16) 12px 24px), #d3e3f7; }
+  .card-body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex: 1; }
+  .card-meta { display: flex; gap: 10px; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-family: 'Montserrat'; font-weight: 600; margin-bottom: 10px; flex-wrap: wrap; }
+  .card-meta .pill { padding: 3px 10px; background: var(--bg-soft); border-radius: 999px; color: var(--primary); }
+  .card-meta .pill.sport { background: rgba(31,138,91,.12); color: #1f8a5b; }
+  .card-meta .pill.culture { background: rgba(167,84,189,.12); color: #a754bd; }
+  .card-meta .pill.edu { background: rgba(214,138,29,.14); color: #b87617; }
+  .card-meta .pill.social { background: rgba(195,63,63,.12); color: #c33f3f; }
+  .card-meta .pill.kids { background: rgba(42,111,219,.14); color: #2a6fdb; }
+  .card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+  .card p { font-size: 14px; color: var(--muted); flex: 1; }
+  .card .card-foot { margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .card-link {
+    font-family: 'Montserrat'; font-weight: 700; font-size: 13px;
+    color: var(--primary-bright); text-transform: uppercase; letter-spacing: .06em;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .card-link:hover { gap: 10px; }
+
+  /* ----------  BENEFITS GRID (icons) ---------- */
+  .benefits { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .benefit {
+    background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 28px 24px; transition: transform .2s, box-shadow .2s;
+  }
+  .benefit:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+  .benefit .icon {
+    width: 56px; height: 56px; border-radius: 14px;
+    background: rgba(42,111,219,.10);
+    display: grid; place-items: center; margin-bottom: 16px;
+    color: var(--primary-bright);
+  }
+  .benefit .icon svg { width: 28px; height: 28px; }
+  .benefit h4 { font-size: 17px; font-weight: 700; margin-bottom: 6px; }
+  .benefit p { font-size: 14px; color: var(--muted); margin: 0; }
+
+  /* ----------  FORM ---------- */
+  .form-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 20px;
+    padding: 36px; box-shadow: var(--shadow-md);
+  }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 700px) { .form-grid { grid-template-columns: 1fr; } }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field.full { grid-column: 1 / -1; }
+  .field label { font-size: 13px; font-weight: 600; color: var(--primary); font-family: 'Montserrat'; letter-spacing: .03em; }
+  .field input, .field select, .field textarea {
+    font-family: inherit; font-size: 15px; color: var(--primary-deep);
+    padding: 12px 14px; border: 1.5px solid var(--border); border-radius: 10px;
+    background: #fff; transition: border-color .15s, box-shadow .15s;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    outline: none; border-color: var(--primary-bright);
+    box-shadow: 0 0 0 4px rgba(42,111,219,.15);
+  }
+  .checkbox { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--muted); }
+  .checkbox input { margin-top: 3px; }
+  .form-msg { margin-top: 16px; padding: 14px 16px; border-radius: 10px; font-size: 14px; display: none; }
+  .form-msg.ok { display: block; background: rgba(31,138,91,.12); color: var(--success); border: 1px solid rgba(31,138,91,.3); }
+  .form-msg.err { display: block; background: rgba(195,63,63,.10); color: var(--danger); border: 1px solid rgba(195,63,63,.3); }
+
+  /* ----------  FAQ ---------- */
+  .faq { display: flex; flex-direction: column; gap: 12px; }
+  .faq details {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 0; overflow: hidden; transition: box-shadow .2s, border-color .2s;
+  }
+  .faq details[open] { box-shadow: var(--shadow-sm); border-color: rgba(42,111,219,.35); }
+  .faq summary {
+    list-style: none; cursor: pointer; padding: 18px 22px;
+    font-family: 'Montserrat'; font-weight: 600; font-size: 16px; color: var(--primary-deep);
+    display: flex; justify-content: space-between; gap: 12px; align-items: center;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after {
+    content: '+'; font-size: 22px; color: var(--primary-bright); transition: transform .2s; line-height: 1;
+  }
+  .faq details[open] summary::after { transform: rotate(45deg); }
+  .faq .answer { padding: 0 22px 18px; font-size: 15px; color: var(--muted); }
+
+  /* ----------  FILTERS ---------- */
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 28px; }
+  .filter-btn {
+    padding: 8px 16px; border-radius: 999px;
+    background: #fff; border: 1.5px solid var(--border);
+    font-family: 'Montserrat'; font-weight: 600; font-size: 13px;
+    color: var(--primary); text-transform: uppercase; letter-spacing: .04em;
+    transition: all .15s;
+  }
+  .filter-btn:hover { border-color: var(--primary-bright); color: var(--primary-bright); }
+  .filter-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+  /* ----------  ABOUT / LEADERSHIP ---------- */
+  .timeline {
+    position: relative; padding-left: 28px;
+    border-left: 2px solid var(--border);
+    display: flex; flex-direction: column; gap: 28px;
+  }
+  .timeline .item { position: relative; }
+  .timeline .item::before {
+    content: ''; position: absolute; left: -36px; top: 4px;
+    width: 16px; height: 16px; border-radius: 50%;
+    background: var(--primary-bright); border: 3px solid #fff; box-shadow: 0 0 0 2px var(--primary-bright);
+  }
+  .timeline .year { font-family: 'Montserrat'; font-weight: 800; color: var(--primary-bright); font-size: 14px; letter-spacing: .08em; }
+  .timeline h4 { font-size: 18px; margin: 4px 0 6px; }
+  .timeline p { margin: 0; color: var(--muted); font-size: 15px; }
+
+  .leaders { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+  .leader {
+    background: #fff; border: 1px solid var(--border); border-radius: 16px;
+    padding: 24px; text-align: center;
+  }
+  .leader .avatar {
+    width: 110px; height: 110px; border-radius: 50%; margin: 0 auto 14px;
+    background:
+      repeating-linear-gradient(135deg, rgba(42,111,219,.08) 0 10px, rgba(42,111,219,.16) 10px 20px),
+      #d9e4f3;
+    display: grid; place-items: center;
+    font-family: 'Montserrat'; font-weight: 800; font-size: 28px; color: rgba(26,60,110,.55);
+  }
+  .leader h4 { font-size: 17px; margin-bottom: 2px; }
+  .leader .role { color: var(--primary-bright); font-size: 13px; font-weight: 600; font-family: 'Montserrat'; text-transform: uppercase; letter-spacing: .06em; }
+  .leader p { font-size: 14px; color: var(--muted); margin-top: 10px; }
+
+  /* ----------  STATS ---------- */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; }
+  .stat {
+    background: #fff; border: 1px solid var(--border); border-radius: 14px;
+    padding: 24px; text-align: center;
+  }
+  .stat .n { font-family: 'Montserrat'; font-weight: 900; font-size: clamp(32px, 4vw, 48px); color: var(--primary-bright); line-height: 1; }
+  .stat .l { font-size: 14px; color: var(--muted); margin-top: 6px; }
+
+  /* ----------  CONTACTS ---------- */
+  .contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; }
+  @media (max-width: 820px) { .contact-grid { grid-template-columns: 1fr; } }
+  .contact-block {
+    background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 28px;
+  }
+  .contact-item { display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+  .contact-item:last-child { border-bottom: 0; }
+  .contact-item .icon { width: 40px; height: 40px; border-radius: 10px; background: rgba(42,111,219,.10); color: var(--primary-bright); display: grid; place-items: center; flex-shrink: 0; }
+  .contact-item .icon svg { width: 20px; height: 20px; }
+  .contact-item .meta { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; font-family: 'Montserrat'; font-weight: 600; }
+  .contact-item .val { font-size: 16px; font-weight: 500; color: var(--primary-deep); }
+  .map-slot {
+    aspect-ratio: 4/3; border-radius: 16px; overflow: hidden;
+    background:
+      repeating-linear-gradient(45deg, rgba(42,111,219,.06) 0 12px, rgba(42,111,219,.12) 12px 24px),
+      #dbe6f5;
+    display: grid; place-items: center;
+  }
+  .map-slot .label { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 12px; color: rgba(26,60,110,.7); background: rgba(255,255,255,.85); padding: 8px 12px; border-radius: 8px; border: 1px dashed rgba(26,60,110,.3); }
+
+  /* ----------  FOOTER ---------- */
+  footer.site {
+    background: var(--primary-deep); color: #c8d6ea;
+    padding: 60px 0 30px; margin-top: 80px;
+  }
+  footer.site .grid {
+    display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 36px;
+  }
+  @media (max-width: 820px) { footer.site .grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { footer.site .grid { grid-template-columns: 1fr; } }
+  footer h5 { color: #fff; font-size: 14px; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 14px; }
+  footer ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+  footer a { color: #c8d6ea; font-size: 14px; }
+  footer a:hover { color: #fff; }
+  footer .logo-mark { filter: brightness(0) invert(1); opacity: .95; }
+  footer .desc { font-size: 14px; color: #93a8c4; margin-top: 14px; max-width: 280px; }
+  .socials { display: flex; gap: 10px; margin-top: 16px; }
+  .socials a {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: rgba(255,255,255,.08); display: grid; place-items: center;
+    transition: background .2s;
+  }
+  .socials a:hover { background: rgba(255,255,255,.16); }
+  .socials svg { width: 18px; height: 18px; color: #fff; }
+  .copyright {
+    margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.10);
+    font-size: 13px; color: #93a8c4; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  }
+
+  /* ----------  PROFSOIUZ BADGE ---------- */
+  .badge-profsoiuz {
+    display: inline-flex; flex-direction: column; align-items: center;
+    background: var(--primary-bright); color: #fff;
+    padding: 5px 9px; border-radius: 6px;
+    font-family: 'Montserrat'; font-weight: 800; font-size: 9px;
+    letter-spacing: .08em; line-height: 1.15; text-transform: uppercase;
+  }
+  .badge-profsoiuz span { display: block; }
+
+  /* ----------  ADMIN ---------- */
+  .admin-shell { min-height: 100vh; background: var(--bg-soft); padding: 0; }
+  .admin-login {
+    min-height: calc(100vh - 84px); display: grid; place-items: center; padding: 40px 20px;
+  }
+  .admin-login .form-card { max-width: 420px; width: 100%; }
+  .admin-layout { display: grid; grid-template-columns: 240px 1fr; min-height: calc(100vh - 84px); }
+  @media (max-width: 760px) { .admin-layout { grid-template-columns: 1fr; } }
+  .admin-side {
+    background: var(--primary-deep); color: #c8d6ea; padding: 24px 16px;
+  }
+  .admin-side .who { font-size: 13px; color: #93a8c4; margin-bottom: 18px; }
+  .admin-nav { display: flex; flex-direction: column; gap: 4px; }
+  .admin-nav button {
+    text-align: left; background: transparent; color: #c8d6ea; border: 0;
+    padding: 12px 14px; border-radius: 8px; font-family: 'Montserrat';
+    font-weight: 600; font-size: 14px; cursor: pointer;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .admin-nav button:hover { background: rgba(255,255,255,.06); color: #fff; }
+  .admin-nav button.active { background: var(--primary-bright); color: #fff; }
+  .admin-main { padding: 32px; }
+  @media (max-width: 760px) { .admin-main { padding: 20px; } }
+  .admin-h { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+  .admin-h h2 { margin: 0; font-size: 26px; }
+  .table-wrap { background: #fff; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; overflow-x: auto; }
+  table.data { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 720px; }
+  table.data th, table.data td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  table.data th { background: var(--bg-soft); font-family: 'Montserrat'; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--primary); }
+  table.data tr:last-child td { border-bottom: 0; }
+  .status { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; font-family: 'Montserrat'; }
+  .status.new { background: rgba(42,111,219,.14); color: #2a6fdb; }
+  .status.progress { background: rgba(214,138,29,.16); color: #b87617; }
+  .status.accepted { background: rgba(31,138,91,.16); color: #1f8a5b; }
+  .status.rejected { background: rgba(195,63,63,.14); color: #c33f3f; }
+  .row-actions { display: flex; gap: 6px; }
+  .icon-btn {
+    width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--border);
+    background: #fff; color: var(--primary); display: grid; place-items: center; cursor: pointer;
+  }
+  .icon-btn:hover { background: var(--bg-soft); border-color: var(--primary-bright); color: var(--primary-bright); }
+  .icon-btn.danger:hover { background: rgba(195,63,63,.10); border-color: var(--danger); color: var(--danger); }
+  .icon-btn svg { width: 16px; height: 16px; }
+
+  .modal-back { position: fixed; inset: 0; background: rgba(20,40,70,.55); display: none; align-items: center; justify-content: center; padding: 20px; z-index: 200; }
+  .modal-back.open { display: flex; }
+  .modal { background: #fff; border-radius: 16px; padding: 28px; max-width: 560px; width: 100%; box-shadow: var(--shadow-lg); max-height: 90vh; overflow-y: auto; }
+  .modal h3 { margin-top: 0; }
+
+  /* reveal-on-scroll */
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.shown { opacity: 1; transform: none; }
+
+  /* utility */
+  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .mt-2 { margin-top: 16px; } .mt-3 { margin-top: 24px; } .mt-4 { margin-top: 32px; }
+  .text-muted { color: var(--muted); }
+  .center { text-align: center; }
+</style>
+</head>
+<body>
+
+<!-- Shared SVG emblem definition -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="vatp-emblem" viewBox="0 0 120 120">
+      <!-- outer ring -->
+      <circle cx="60" cy="60" r="58" fill="#ffffff" stroke="#1A3C6E" stroke-width="2.5"/>
+      <!-- inner ring band -->
+      <circle cx="60" cy="60" r="52" fill="#1A3C6E"/>
+      <circle cx="60" cy="60" r="44" fill="#ffffff"/>
+      <!-- curved text path -->
+      <path id="vatp-arc-top" d="M 14,60 A 46,46 0 0 1 106,60" fill="none"/>
+      <path id="vatp-arc-bot" d="M 14,60 A 46,46 0 0 0 106,60" fill="none"/>
+      <text font-family="Montserrat, Arial, sans-serif" font-size="7" font-weight="700" fill="#ffffff" letter-spacing="0.3">
+        <textPath href="#vatp-arc-top" startOffset="50%" text-anchor="middle">ПРОФСОЮЗ • ВЕРХНЕВОЛЖСКОЕ АТП</textPath>
+      </text>
+      <text font-family="Montserrat, Arial, sans-serif" font-size="6.5" font-weight="700" fill="#ffffff" letter-spacing="1">
+        <textPath href="#vatp-arc-bot" startOffset="50%" text-anchor="middle">★  ОСНОВАН В 1987 ГОДУ  ★</textPath>
+      </text>
+
+      <!-- inner content: road + bus + monogram -->
+      <!-- road perspective lines -->
+      <g opacity=".55">
+        <path d="M 30,82 L 50,52 M 90,82 L 70,52" stroke="#bdd1ea" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M 60,52 L 60,82" stroke="#bdd1ea" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2 3"/>
+      </g>
+      <!-- horizon arc -->
+      <path d="M 30,82 Q 60,76 90,82" fill="none" stroke="#1A3C6E" stroke-width="1.2" opacity=".35"/>
+
+      <!-- bus silhouette -->
+      <g transform="translate(60,60)">
+        <!-- bus body -->
+        <rect x="-17" y="-12" width="34" height="20" rx="3.5" fill="#1A3C6E"/>
+        <!-- roof highlight -->
+        <rect x="-17" y="-12" width="34" height="3" rx="1.5" fill="#2a6fdb"/>
+        <!-- windshield -->
+        <rect x="-14" y="-8" width="28" height="6" rx="1" fill="#cfe0f3"/>
+        <!-- window divider -->
+        <line x1="-3" y1="-8" x2="-3" y2="-2" stroke="#1A3C6E" stroke-width="0.8"/>
+        <line x1="7" y1="-8" x2="7" y2="-2" stroke="#1A3C6E" stroke-width="0.8"/>
+        <!-- headlights -->
+        <circle cx="-13" cy="4" r="1.2" fill="#ffd66b"/>
+        <circle cx="13" cy="4" r="1.2" fill="#ffd66b"/>
+        <!-- wheels -->
+        <circle cx="-10" cy="9" r="3.2" fill="#1A3C6E" stroke="#ffffff" stroke-width="1"/>
+        <circle cx="10" cy="9" r="3.2" fill="#1A3C6E" stroke="#ffffff" stroke-width="1"/>
+        <circle cx="-10" cy="9" r="1.2" fill="#cfe0f3"/>
+        <circle cx="10" cy="9" r="1.2" fill="#cfe0f3"/>
+      </g>
+
+      <!-- monogram banner -->
+      <g transform="translate(60,38)">
+        <rect x="-22" y="-7" width="44" height="14" rx="2" fill="#1A3C6E"/>
+        <polygon points="-22,-7 -26,-3 -22,1" fill="#13284a"/>
+        <polygon points="22,-7 26,-3 22,1" fill="#13284a"/>
+        <text x="0" y="3" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1.2">ВАТП</text>
+      </g>
+
+      <!-- laurels (left and right) -->
+      <g opacity=".7" fill="none" stroke="#1A3C6E" stroke-width="1.2" stroke-linecap="round">
+        <!-- left branch -->
+        <path d="M 22,72 Q 26,62 30,52"/>
+        <path d="M 23,68 Q 19,66 18,63"/>
+        <path d="M 25,62 Q 21,60 20,57"/>
+        <path d="M 27,57 Q 23,55 22,52"/>
+        <path d="M 23,68 Q 27,66 28,63"/>
+        <path d="M 25,62 Q 29,60 30,57"/>
+        <!-- right branch -->
+        <path d="M 98,72 Q 94,62 90,52"/>
+        <path d="M 97,68 Q 101,66 102,63"/>
+        <path d="M 95,62 Q 99,60 100,57"/>
+        <path d="M 93,57 Q 97,55 98,52"/>
+        <path d="M 97,68 Q 93,66 92,63"/>
+        <path d="M 95,62 Q 91,60 90,57"/>
+      </g>
+
+      <!-- bottom star ornaments -->
+      <g fill="#1A3C6E">
+        <circle cx="60" cy="96" r="1.5"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ====================== HEADER ====================== -->
+<header class="site">
+  <div class="container nav-row">
+    <a href="#home" class="logo" aria-label="Профсоюз ВАТП — на главную">
+      <div class="logo-mark">
+        <svg viewBox="0 0 120 120"><use href="#vatp-emblem"></use></svg>
+      </div>
+      <div class="logo-text">Профсоюз<br/>ООО «Верхневолжское АТП»</div>
+    </a>
+
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+
+    <nav class="primary" id="primaryNav" aria-label="Основная навигация">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="#home" data-route="home">Главная</a></li>
+        <li class="has-submenu">
+          <a class="nav-link" href="#about" data-route="about">О нас
+            <svg class="caret" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg>
+          </a>
+          <ul class="submenu">
+            <li><a href="#about/history">История</a></li>
+            <li><a href="#about/leadership">Руководство</a></li>
+            <li><a href="#about/charter">Устав</a></li>
+          </ul>
+        </li>
+        <li class="has-submenu">
+          <a class="nav-link" href="#members" data-route="members">Для членов
+            <svg class="caret" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg>
+          </a>
+          <ul class="submenu">
+            <li><a href="#members/benefits">Льготы и выплаты</a></li>
+            <li><a href="#members/legal">Правовая помощь</a></li>
+            <li><a href="#members/edu">Обучение</a></li>
+          </ul>
+        </li>
+        <li><a class="nav-link" href="#kids" data-route="kids">Детский отдых</a></li>
+        <li><a class="nav-link" href="#events" data-route="events">Мероприятия</a></li>
+        <li><a class="nav-link" href="#contacts" data-route="contacts">Контакты</a></li>
+        <li><a class="nav-link cta" href="#join" data-route="join">Вступить</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ====================== HOME ====================== -->
+<section class="page" id="page-home">
+  <div class="hero">
+    <div class="hero-roads" aria-hidden="true">
+      <svg viewBox="0 0 1600 600" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <pattern id="dashes" x="0" y="0" width="20" height="3" patternUnits="userSpaceOnUse">
+            <rect width="12" height="3" fill="#9bb5d9"/>
+          </pattern>
+        </defs>
+        <!-- top winding road -->
+        <path d="M-50,140 Q280,30 540,150 T1100,140 Q1380,140 1700,80" fill="none" stroke="#bdd1ea" stroke-width="44" stroke-linecap="round"/>
+        <path d="M-50,140 Q280,30 540,150 T1100,140 Q1380,140 1700,80" fill="none" stroke="url(#dashes)" stroke-width="2" stroke-dasharray="14 10"/>
+        <!-- bottom winding road -->
+        <path d="M-50,520 Q300,420 620,520 T1200,500 Q1450,490 1700,560" fill="none" stroke="#bdd1ea" stroke-width="44" stroke-linecap="round"/>
+        <path d="M-50,520 Q300,420 620,520 T1200,500 Q1450,490 1700,560" fill="none" stroke="url(#dashes)" stroke-width="2" stroke-dasharray="14 10"/>
+        <!-- bus silhouette left -->
+        <g transform="translate(70,210)" opacity=".45">
+          <rect x="0" y="0" width="90" height="40" rx="6" fill="none" stroke="#7a9ac9" stroke-width="2.5"/>
+          <rect x="8" y="8" width="20" height="14" fill="none" stroke="#7a9ac9" stroke-width="2"/>
+          <rect x="34" y="8" width="20" height="14" fill="none" stroke="#7a9ac9" stroke-width="2"/>
+          <rect x="60" y="8" width="22" height="14" fill="none" stroke="#7a9ac9" stroke-width="2"/>
+          <circle cx="22" cy="44" r="6" fill="none" stroke="#7a9ac9" stroke-width="2.5"/>
+          <circle cx="70" cy="44" r="6" fill="none" stroke="#7a9ac9" stroke-width="2.5"/>
+        </g>
+        <!-- bus silhouette right -->
+        <g transform="translate(1380,110)" opacity=".4">
+          <rect x="0" y="0" width="90" height="40" rx="6" fill="none" stroke="#7a9ac9" stroke-width="2.5"/>
+          <rect x="8" y="8" width="20" height="14" fill="none" stroke="#7a9ac9" stroke-width="2"/>
+          <rect x="34" y="8" width="20" height="14" fill="none" stroke="#7a9ac9" stroke-width="2"/>
+          <rect x="60" y="8" width="22" height="14" fill="none" stroke="#7a9ac9" stroke-width="2"/>
+          <circle cx="22" cy="44" r="6" fill="none" stroke="#7a9ac9" stroke-width="2.5"/>
+          <circle cx="70" cy="44" r="6" fill="none" stroke="#7a9ac9" stroke-width="2.5"/>
+        </g>
+        <!-- small bus bottom -->
+        <g transform="translate(110,455)" opacity=".4">
+          <rect x="0" y="0" width="70" height="32" rx="5" fill="none" stroke="#7a9ac9" stroke-width="2.5"/>
+          <rect x="6" y="6" width="14" height="12" fill="none" stroke="#7a9ac9" stroke-width="2"/>
+          <rect x="26" y="6" width="14" height="12" fill="none" stroke="#7a9ac9" stroke-width="2"/>
+          <rect x="46" y="6" width="18" height="12" fill="none" stroke="#7a9ac9" stroke-width="2"/>
+          <circle cx="18" cy="35" r="5" fill="none" stroke="#7a9ac9" stroke-width="2.5"/>
+          <circle cx="54" cy="35" r="5" fill="none" stroke="#7a9ac9" stroke-width="2.5"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="container hero-content">
+      <h1>Ваш надёжный партнёр<br/>в защите трудовых прав</h1>
+      <p class="sub">Профсоюз ВАТП — для каждого сотрудника предприятия</p>
+      <div class="hero-cta">
+        <a href="#join" class="btn btn-primary">Вступить в профсоюз</a>
+        <a href="#events" class="btn btn-ghost">Актуальные мероприятия</a>
+      </div>
+
+      <div class="hero-illu">
+        <div class="illu-slot">
+          <div class="label">[illustration] дети на отдыхе в&nbsp;летнем&nbsp;лагере</div>
+        </div>
+        <div class="illu-slot right">
+          <div class="label">[illustration] семья на пляже / летний отпуск</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats strip -->
+  <section class="block">
+    <div class="container">
+      <div class="stats">
+        <div class="stat reveal"><div class="n" data-count="1247">0</div><div class="l">Членов профсоюза</div></div>
+        <div class="stat reveal"><div class="n" data-count="38">0</div><div class="l">Лет защищаем права</div></div>
+        <div class="stat reveal"><div class="n" data-count="420">0</div><div class="l">Путёвок ежегодно</div></div>
+        <div class="stat reveal"><div class="n" data-count="96">0</div><div class="l">% выигранных дел</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live offers -->
+  <section class="block alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Главное сейчас</span>
+        <h2>Актуальные предложения</h2>
+        <p>Ближайшие мероприятия, доступные путёвки и социальные акции для членов профсоюза и их семей.</p>
+      </div>
+      <div class="cards" id="homeOffers"><!-- rendered --></div>
+      <div class="center mt-4">
+        <a href="#events" class="btn btn-ghost">Все мероприятия →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="block">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Новости</span>
+        <h2>Что нового в профсоюзе</h2>
+      </div>
+      <div class="cards" id="homeNews"><!-- rendered --></div>
+    </div>
+  </section>
+</section>
+
+
+<!-- ====================== ABOUT ====================== -->
+<section class="page" id="page-about">
+  <section class="block">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">О нас</span>
+        <h2>Профсоюз ООО «Верхневолжское АТП»</h2>
+        <p>Мы объединяем водителей, кондукторов, механиков, ремонтников и инженерно-технический персонал предприятия. Защищаем интересы сотрудников с 1987 года.</p>
+      </div>
+
+      <h3 id="history" class="mt-4">История</h3>
+      <div class="timeline mt-3">
+        <div class="item reveal"><div class="year">1987</div><h4>Основание организации</h4><p>Создан первичный профсоюзный комитет на базе автотранспортного предприятия.</p></div>
+        <div class="item reveal"><div class="year">2003</div><h4>Расширение льгот</h4><p>Подписан первый коллективный договор с расширенным соцпакетом и доплатами.</p></div>
+        <div class="item reveal"><div class="year">2014</div><h4>Программа детского отдыха</h4><p>Запущена ежегодная программа путёвок в лагеря и санатории для детей сотрудников.</p></div>
+        <div class="item reveal"><div class="year">2024</div><h4>Цифровая трансформация</h4><p>Запущен онлайн-сервис заявок, обращений и подачи документов на льготы.</p></div>
+      </div>
+
+      <h3 id="leadership" class="mt-4" style="margin-top:60px">Руководство</h3>
+      <div class="leaders mt-3">
+        <div class="leader reveal"><div class="avatar">АИ</div><h4>Андрей Иванов</h4><div class="role">Председатель</div><p>В профсоюзном движении с 2002 года. Курирует стратегию, переговоры с работодателем.</p></div>
+        <div class="leader reveal"><div class="avatar">МК</div><h4>Мария Кузнецова</h4><div class="role">Зам. председателя</div><p>Социальные программы, путёвки, культурно-массовая работа.</p></div>
+        <div class="leader reveal"><div class="avatar">СП</div><h4>Сергей Петров</h4><div class="role">Юрист профсоюза</div><p>Правовая защита, представительство в суде, консультации членов.</p></div>
+        <div class="leader reveal"><div class="avatar">ЕН</div><h4>Елена Николаева</h4><div class="role">Казначей</div><p>Финансовая отчётность, материальная помощь, выплаты.</p></div>
+      </div>
+
+      <h3 id="charter" class="mt-4" style="margin-top:60px">Устав</h3>
+      <p class="text-muted">Деятельность профсоюзной организации регулируется Уставом, принятым на учредительной конференции и обновлённым в 2021 году. Основные положения:</p>
+      <div class="benefits mt-3">
+        <div class="benefit reveal"><div class="icon">①</div><h4>Цели и задачи</h4><p>Защита трудовых, социально-экономических прав и интересов членов профсоюза.</p></div>
+        <div class="benefit reveal"><div class="icon">②</div><h4>Членство</h4><p>Условия вступления и выхода, права и обязанности членов организации.</p></div>
+        <div class="benefit reveal"><div class="icon">③</div><h4>Органы управления</h4><p>Конференция, профком, ревизионная комиссия и порядок их избрания.</p></div>
+        <div class="benefit reveal"><div class="icon">④</div><h4>Финансы</h4><p>Источники средств, профвзносы и направления их использования.</p></div>
+      </div>
+      <div class="mt-3"><a href="#" class="btn btn-ghost btn-sm" onclick="alert('Файл устава будет добавлен администратором.');return false;">📄 Скачать Устав (PDF)</a></div>
+    </div>
+  </section>
+</section>
+
+
+<!-- ====================== MEMBERS ====================== -->
+<section class="page" id="page-members">
+  <section class="block">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Сервисы</span>
+        <h2>Для членов профсоюза</h2>
+        <p>Полный набор льгот, выплат и услуг, доступных при членстве в профсоюзе ВАТП.</p>
+      </div>
+
+      <h3 id="benefits">Льготы и выплаты</h3>
+      <div class="benefits mt-3">
+        <div class="benefit reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M5 8h11a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h11"/></svg></div>
+          <h4>Материальная помощь</h4><p>Выплаты при рождении ребёнка, свадьбе, тяжёлой болезни, утрате близких.</p>
+        </div>
+        <div class="benefit reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l9 4v6c0 5-3.8 9.4-9 10-5.2-.6-9-5-9-10V6l9-4z"/></svg></div>
+          <h4>Дополнительные доплаты</h4><p>Премии к юбилеям, выход на пенсию, длительный стаж работы на предприятии.</p>
+        </div>
+        <div class="benefit reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h4>Санаторно-курортное лечение</h4><p>Льготные путёвки в санатории партнёров — со скидкой до 60% от стоимости.</p>
+        </div>
+        <div class="benefit reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+          <h4>Скидки у партнёров</h4><p>Программа лояльности: магазины, аптеки, СТО, фитнес-клубы — со скидкой 5–25%.</p>
+        </div>
+      </div>
+
+      <h3 id="legal" class="mt-4" style="margin-top:60px">Правовая помощь</h3>
+      <p class="text-muted" style="max-width:740px">Юрист профсоюза бесплатно консультирует членов организации по вопросам трудового законодательства, представляет интересы в инспекции труда и в суде.</p>
+      <div class="cards mt-3">
+        <div class="card reveal">
+          <div class="card-media"><div class="label">[консультация юриста]</div></div>
+          <div class="card-body"><h3>Бесплатные консультации</h3><p>Каждый вторник и четверг с 15:00 до 18:00. Запись по тел. +7&nbsp;(485)&nbsp;000-00-00.</p></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-media social"><div class="label">[зал судебных заседаний]</div></div>
+          <div class="card-body"><h3>Представительство в суде</h3><p>Помощь при трудовых спорах, восстановлении на работе, оспаривании дисциплинарных взысканий.</p></div>
+        </div>
+        <div class="card reveal">
+          <div class="card-media kids"><div class="label">[документы / договор]</div></div>
+          <div class="card-body"><h3>Проверка договоров</h3><p>Анализ трудового договора, дополнительных соглашений, приказов работодателя.</p></div>
+        </div>
+      </div>
+
+      <h3 id="edu" class="mt-4" style="margin-top:60px">Обучение</h3>
+      <div class="cards mt-3">
+        <div class="card reveal">
+          <div class="card-media edu"><div class="label">[обучение водителей]</div></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="pill edu">Профобучение</span></div>
+            <h3>Повышение категории водителя</h3><p>Профсоюз компенсирует до 70% стоимости обучения для членов организации со стажем от 2 лет.</p>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="card-media edu"><div class="label">[компьютерные курсы]</div></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="pill edu">Цифровые навыки</span></div>
+            <h3>Компьютерная грамотность</h3><p>Бесплатные курсы для сотрудников старшего возраста — Госуслуги, банковские приложения, безопасность.</p>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="card-media culture"><div class="label">[лекция / семинар]</div></div>
+          <div class="card-body">
+            <div class="card-meta"><span class="pill culture">Семинары</span></div>
+            <h3>Трудовое право для каждого</h3><p>Ежеквартальные открытые семинары о ваших правах в трудовых отношениях.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+
+<!-- ====================== KIDS ====================== -->
+<section class="page" id="page-kids">
+  <div class="hero" style="padding: 60px 0 70px;">
+    <div class="hero-roads" aria-hidden="true">
+      <svg viewBox="0 0 1600 400" preserveAspectRatio="xMidYMid slice">
+        <path d="M-50,120 Q400,40 800,120 T1700,100" fill="none" stroke="#bdd1ea" stroke-width="40" stroke-linecap="round"/>
+        <path d="M-50,300 Q400,360 800,290 T1700,320" fill="none" stroke="#bdd1ea" stroke-width="40" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="container hero-content">
+      <span class="eyebrow">Лето 2026</span>
+      <h1 style="font-size:clamp(30px,4.4vw,58px)">Детский отдых</h1>
+      <p class="sub">Путёвки в лагеря, санатории и тематические смены для детей сотрудников ВАТП</p>
+    </div>
+  </div>
+
+  <section class="block">
+    <div class="container">
+      <div class="stats">
+        <div class="stat reveal"><div class="n" data-count="420">0</div><div class="l">Путёвок в сезоне</div></div>
+        <div class="stat reveal"><div class="n" data-count="60">0</div><div class="l">% компенсации стоимости</div></div>
+        <div class="stat reveal"><div class="n" data-count="12">0</div><div class="l">Лагерей-партнёров</div></div>
+      </div>
+
+      <div class="section-head mt-4" style="margin-top: 60px;">
+        <h2>Доступные путёвки</h2>
+        <p>Заявку на путёвку подавайте в профком до 30 апреля.</p>
+      </div>
+      <div class="cards" id="kidsList"><!-- rendered --></div>
+
+      <div class="section-head mt-4" style="margin-top: 60px;">
+        <h2>Субсидии и порядок получения</h2>
+      </div>
+      <div class="benefits">
+        <div class="benefit reveal"><div class="icon">1</div><h4>Подача заявки</h4><p>Заполните анкету ребёнка в профкоме или онлайн на сайте.</p></div>
+        <div class="benefit reveal"><div class="icon">2</div><h4>Согласование</h4><p>Комиссия рассматривает заявки в порядке очерёдности и социальной нуждаемости.</p></div>
+        <div class="benefit reveal"><div class="icon">3</div><h4>Оплата</h4><p>Член профсоюза оплачивает 30–40% стоимости, остальное компенсирует профсоюз и предприятие.</p></div>
+        <div class="benefit reveal"><div class="icon">4</div><h4>Получение путёвки</h4><p>Документы выдаются за 10 дней до начала смены. Возможен групповой трансфер.</p></div>
+      </div>
+    </div>
+  </section>
+</section>
+
+
+<!-- ====================== EVENTS ====================== -->
+<section class="page" id="page-events">
+  <section class="block">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Афиша</span>
+        <h2>Мероприятия профсоюза</h2>
+        <p>Спортивные турниры, культурные поездки, обучающие семинары и социальные акции.</p>
+      </div>
+
+      <div class="filters" id="eventFilters">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="sport">Спорт</button>
+        <button class="filter-btn" data-filter="culture">Культура</button>
+        <button class="filter-btn" data-filter="edu">Обучение</button>
+        <button class="filter-btn" data-filter="social">Соц. помощь</button>
+      </div>
+
+      <div class="cards" id="eventsList"><!-- rendered --></div>
+
+      <div class="section-head mt-4" style="margin-top: 70px;">
+        <h2 style="font-size: 28px;">Архив мероприятий</h2>
+        <p>Прошедшие события и фотогалереи.</p>
+      </div>
+      <div class="cards" id="eventsArchive"><!-- rendered --></div>
+    </div>
+  </section>
+</section>
+
+
+<!-- ====================== JOIN ====================== -->
+<section class="page" id="page-join">
+  <section class="block">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Ключевой шаг</span>
+        <h2>Вступить в профсоюз ВАТП</h2>
+        <p style="margin: 0 auto;">Заполните заявку — мы свяжемся с вами в течение 2 рабочих дней. Это бесплатно и ни к чему не обязывает до подписания.</p>
+      </div>
+
+      <div style="display:grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: start;" class="join-grid">
+        <form class="form-card reveal" id="joinForm" novalidate>
+          <h3 style="margin-top:0">Анкета члена профсоюза</h3>
+          <div class="form-grid mt-2">
+            <div class="field full">
+              <label for="f_fio">ФИО *</label>
+              <input type="text" id="f_fio" name="fio" required placeholder="Иванов Иван Иванович" />
+            </div>
+            <div class="field">
+              <label for="f_pos">Должность *</label>
+              <input type="text" id="f_pos" name="position" required placeholder="Водитель автобуса" />
+            </div>
+            <div class="field">
+              <label for="f_dep">Подразделение *</label>
+              <input type="text" id="f_dep" name="department" required placeholder="Колонна № 2" />
+            </div>
+            <div class="field">
+              <label for="f_phone">Телефон *</label>
+              <input type="tel" id="f_phone" name="phone" required placeholder="+7 (___) ___-__-__" />
+            </div>
+            <div class="field">
+              <label for="f_email">Email</label>
+              <input type="email" id="f_email" name="email" placeholder="ivanov@example.ru" />
+            </div>
+            <div class="field">
+              <label for="f_bd">Дата рождения *</label>
+              <input type="date" id="f_bd" name="birth" required />
+            </div>
+            <div class="field">
+              <label for="f_exp">Стаж на предприятии</label>
+              <select id="f_exp" name="experience">
+                <option>Менее 1 года</option><option>1–5 лет</option><option>5–10 лет</option><option>Более 10 лет</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label class="checkbox">
+                <input type="checkbox" id="f_consent" required />
+                <span>Я даю согласие на обработку персональных данных в соответствии с ФЗ-152 и подтверждаю, что ознакомлен с Уставом профсоюзной организации.</span>
+              </label>
+            </div>
+          </div>
+          <div style="display:flex; gap:12px; align-items:center; margin-top: 22px; flex-wrap: wrap;">
+            <button type="submit" class="btn btn-primary">Подать заявку</button>
+            <span class="text-muted" style="font-size:13px">* — обязательные поля</span>
+          </div>
+          <div class="form-msg" id="joinMsg"></div>
+        </form>
+
+        <aside class="reveal">
+          <h3>Преимущества членства</h3>
+          <div class="benefits" style="grid-template-columns: 1fr;">
+            <div class="benefit">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg></div>
+              <h4>Льготы и выплаты</h4><p>Материальная помощь, доплаты к юбилеям, страхование от несчастных случаев.</p>
+            </div>
+            <div class="benefit">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l9 4v6c0 5-3.8 9.4-9 10-5.2-.6-9-5-9-10V6l9-4z"/></svg></div>
+              <h4>Защита прав</h4><p>Юридическая поддержка в трудовых спорах, представительство в суде.</p>
+            </div>
+            <div class="benefit">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
+              <h4>Путёвки и отдых</h4><p>Льготный детский, семейный и санаторный отдых со скидкой до 60%.</p>
+            </div>
+            <div class="benefit">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/></svg></div>
+              <h4>Скидки у партнёров</h4><p>Дисконтная карта члена профсоюза в магазинах, аптеках, СТО.</p>
+            </div>
+            <div class="benefit">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7l9 6 9-6"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg></div>
+              <h4>Обучение и развитие</h4><p>Компенсация курсов повышения категории, цифровые навыки, семинары.</p>
+            </div>
+            <div class="benefit">
+              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/></svg></div>
+              <h4>Гибкие условия</h4><p>Взнос всего 1% от зарплаты, удержание автоматически из расчётного листа.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="section-head mt-4 center" style="margin-top: 70px;">
+        <h2 style="font-size: 30px;">Частые вопросы</h2>
+      </div>
+      <div class="faq" style="max-width: 820px; margin: 0 auto;">
+        <details><summary>Как вступить в профсоюз?</summary><div class="answer">Заполните анкету выше или возьмите бланк заявления в кабинете профкома (корпус А, каб. 12). Решение комиссии — в течение 5 рабочих дней.</div></details>
+        <details><summary>Сколько стоит членство?</summary><div class="answer">Членский взнос составляет 1% от ежемесячной заработной платы. Удерживается автоматически бухгалтерией, отдельно платить ничего не нужно.</div></details>
+        <details><summary>Какие льготы я получу сразу после вступления?</summary><div class="answer">С момента вступления доступны: правовая помощь, скидки у партнёров, участие в мероприятиях. Право на материальную помощь и путёвки — после 3 месяцев членства.</div></details>
+        <details><summary>Может ли руководитель уволить за вступление в профсоюз?</summary><div class="answer">Нет. Это прямо запрещено ст. 9 ФЗ «О профессиональных союзах». Любое давление — основание для нашей правовой защиты и обращения в инспекцию труда.</div></details>
+        <details><summary>Можно ли выйти из профсоюза?</summary><div class="answer">Да, в любое время. Достаточно подать письменное заявление в профком. Удержание взносов прекращается со следующего месяца.</div></details>
+      </div>
+
+      <div class="contact-block mt-4 reveal" style="max-width: 720px; margin: 50px auto 0;">
+        <h3 style="margin-top:0">Ответственный за вступление</h3>
+        <div class="contact-item">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
+          <div><div class="meta">Куратор</div><div class="val">Мария Кузнецова, зам. председателя</div></div>
+        </div>
+        <div class="contact-item">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92V21a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 5.18 2 2 0 0 1 4.11 3h4.09a2 2 0 0 1 2 1.72c.13.93.34 1.84.63 2.71a2 2 0 0 1-.45 2.11L8.91 11.09a16 16 0 0 0 6 6l1.55-1.47a2 2 0 0 1 2.11-.45c.87.29 1.78.5 2.71.63a2 2 0 0 1 1.72 2.02z"/></svg></div>
+          <div><div class="meta">Телефон</div><div class="val">+7 (485) 000-00-00, доб. 142</div></div>
+        </div>
+        <div class="contact-item">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+          <div><div class="meta">Email</div><div class="val">join@profsouz-vatp.ru</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+
+<!-- ====================== CONTACTS ====================== -->
+<section class="page" id="page-contacts">
+  <section class="block">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Связь</span>
+        <h2>Контакты</h2>
+        <p>Профком работает в будни с 9:00 до 18:00. Личный приём — каждый вторник.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-block reveal">
+          <div class="contact-item">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="meta">Адрес</div><div class="val">г. Тверь, Ленинградское ш., 105, корп. А, каб. 12</div></div>
+          </div>
+          <div class="contact-item">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92V21a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 5.18 2 2 0 0 1 4.11 3h4.09a2 2 0 0 1 2 1.72c.13.93.34 1.84.63 2.71a2 2 0 0 1-.45 2.11L8.91 11.09a16 16 0 0 0 6 6l1.55-1.47a2 2 0 0 1 2.11-.45c.87.29 1.78.5 2.71.63a2 2 0 0 1 1.72 2.02z"/></svg></div>
+            <div><div class="meta">Телефон</div><div class="val">+7 (485) 000-00-00</div></div>
+          </div>
+          <div class="contact-item">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+            <div><div class="meta">Email</div><div class="val">info@profsouz-vatp.ru</div></div>
+          </div>
+          <div class="contact-item">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/></svg></div>
+            <div><div class="meta">Часы работы</div><div class="val">Пн–Пт: 9:00 – 18:00 · Личный приём: Вт 15:00–18:00</div></div>
+          </div>
+        </div>
+
+        <div class="map-slot"><div class="label">[карта проезда — Яндекс/2ГИС]</div></div>
+      </div>
+
+      <div class="mt-4" style="margin-top: 60px;">
+        <h3>Написать нам</h3>
+        <form class="form-card reveal" id="contactForm" novalidate>
+          <div class="form-grid">
+            <div class="field"><label>Ваше имя *</label><input type="text" name="name" required /></div>
+            <div class="field"><label>Email или телефон *</label><input type="text" name="contact" required /></div>
+            <div class="field full"><label>Сообщение *</label><textarea name="message" rows="5" required></textarea></div>
+          </div>
+          <button type="submit" class="btn btn-primary mt-2">Отправить</button>
+          <div class="form-msg" id="contactMsg"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</section>
+
+
+<!-- ====================== ADMIN ====================== -->
+<section class="page" id="page-admin">
+  <div class="admin-shell" id="adminShell"><!-- rendered --></div>
+</section>
+
+</main>
+
+
+<!-- ====================== FOOTER ====================== -->
+<footer class="site">
+  <div class="container">
+    <div class="grid">
+      <div>
+        <div class="logo">
+          <div class="logo-mark">
+            <svg viewBox="0 0 120 120"><use href="#vatp-emblem"></use></svg>
+          </div>
+        </div>
+        <p class="desc">Первичная профсоюзная организация ООО «Верхневолжское АТП». Защищаем трудовые и социальные права сотрудников с 1987 года.</p>
+        <div class="socials">
+          <a href="#" aria-label="ВКонтакте"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.55 17.5c-5.4 0-8.48-3.7-8.6-9.85h2.7c.09 4.52 2.08 6.43 3.66 6.82V7.65h2.55v3.9c1.56-.17 3.2-1.95 3.75-3.9h2.55a7.06 7.06 0 0 1-3.25 4.6 7.32 7.32 0 0 1 3.8 5.25h-2.8c-.4-1.6-1.9-2.85-4.05-3.05V17.5h-.3z"/></svg></a>
+          <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.5L2.8 11.7c-1 .4-1 1 .2 1.3l4.8 1.5 1.8 5.6c.2.6.4.9.9.9.4 0 .6-.2.9-.5l2.2-2.2 4.6 3.4c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.2-.5-1.8-1.5-1.4zm-4.4 4l-8.4 7.6-.3 3.5-1.8-5.5 10.5-5.6z"/></svg></a>
+          <a href="#" aria-label="Одноклассники"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm0 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm-5.2 7.3a1.2 1.2 0 0 1 1.8-.2c1 .8 2.2 1.3 3.4 1.3s2.4-.4 3.4-1.3a1.2 1.2 0 0 1 1.8.2 1.2 1.2 0 0 1-.2 1.7c-.9.8-2 1.4-3.2 1.6l3 3a1.2 1.2 0 0 1-1.7 1.7l-3-3-3 3a1.2 1.2 0 0 1-1.7-1.7l3-3c-1.2-.2-2.3-.8-3.2-1.6a1.2 1.2 0 0 1-.4-1.7z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Навигация</h5>
+        <ul>
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#members">Для членов</a></li>
+          <li><a href="#kids">Детский отдых</a></li>
+          <li><a href="#events">Мероприятия</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Сервисы</h5>
+        <ul>
+          <li><a href="#join">Вступить в профсоюз</a></li>
+          <li><a href="#members/legal">Правовая помощь</a></li>
+          <li><a href="#members/benefits">Льготы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+          <li><a href="#admin">Админ-панель</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Контакты</h5>
+        <ul>
+          <li>г. Тверь, Ленинградское ш., 105</li>
+          <li>+7 (485) 000-00-00</li>
+          <li>info@profsouz-vatp.ru</li>
+          <li>Пн–Пт: 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2024–2026 Профсоюз ООО «Верхневолжское АТП». Все права защищены.</span>
+      <span>Сделано с заботой о сотрудниках</span>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ====================== JS ====================== -->
+<script>
+(() => {
+  // ---------- Default seed data ----------
+  const seedEvents = [
+    { id: 'ev1', title: 'Турнир по мини-футболу', date: '2026-06-12', cat: 'sport', desc: 'Ежегодный кубок профсоюза среди подразделений. Регистрация команд до 5 июня.', archived: false },
+    { id: 'ev2', title: 'Поездка в Тверской драмтеатр', date: '2026-05-28', cat: 'culture', desc: 'Льготные билеты на спектакль «Ревизор». Трансфер от предприятия.', archived: false },
+    { id: 'ev3', title: 'Семинар: ваши права в отпуске', date: '2026-06-04', cat: 'edu', desc: 'Юрист профсоюза разберёт типовые споры по отпускным выплатам.', archived: false },
+    { id: 'ev4', title: 'Сбор гумпомощи ветеранам', date: '2026-05-22', cat: 'social', desc: 'Акция ко Дню памяти и скорби. Сбор продуктовых наборов до 20 мая.', archived: false },
+    { id: 'ev5', title: 'День водителя — концерт', date: '2026-10-26', cat: 'culture', desc: 'Праздничный концерт ко Дню работника автомобильного транспорта.', archived: false },
+    { id: 'ev6', title: 'Курсы 1-й помощи', date: '2026-06-18', cat: 'edu', desc: 'Сертифицированные курсы оказания первой помощи. Места ограничены.', archived: false },
+    { id: 'ev7', title: 'Лыжный кросс «Тверь–2026»', date: '2026-02-15', cat: 'sport', desc: 'Зимний кросс среди членов профсоюза. Награждение победителей.', archived: true },
+    { id: 'ev8', title: 'Новогодний детский утренник', date: '2025-12-27', cat: 'culture', desc: 'Праздник с подарками для детей сотрудников от 3 до 12 лет.', archived: true },
+    { id: 'ev9', title: 'Благотворительный субботник', date: '2025-09-14', cat: 'social', desc: 'Уборка территории парка совместно с городской администрацией.', archived: true },
+  ];
+  const seedKids = [
+    { id: 'k1', title: 'Лагерь «Сосновый бор»', date: '2026-06-10 – 06-30', desc: 'Подмосковье, 21 день. Спорт, творчество, экскурсии. Возраст 8–14 лет.', cat: 'kids' },
+    { id: 'k2', title: 'Санаторий «Берёзка»', date: '2026-07-05 – 07-25', desc: 'Тверская область, оздоровительная программа. Возраст 6–12 лет.', cat: 'kids' },
+    { id: 'k3', title: 'Семейный отдых «Волга»', date: '2026-07-15 – 07-22', desc: 'Турбаза на Волге, путёвки для всей семьи со скидкой 50%.', cat: 'kids' },
+    { id: 'k4', title: 'Спортивная смена «Чемпион»', date: '2026-08-01 – 08-15', desc: 'Профильная смена: футбол, плавание, лёгкая атлетика. Возраст 10–15 лет.', cat: 'sport' },
+    { id: 'k5', title: 'Творческая смена «АРТ-лето»', date: '2026-06-20 – 07-04', desc: 'Театр, музыка, рисование. Возраст 7–13 лет.', cat: 'culture' },
+    { id: 'k6', title: 'Эко-лагерь «Лесной»', date: '2026-08-10 – 08-22', desc: 'Походы, ориентирование, экология. Возраст 11–16 лет.', cat: 'edu' },
+  ];
+  const seedNews = [
+    { id: 'n1', title: 'Подписан новый коллективный договор', date: '2026-04-20', desc: 'Расширен пакет соцльгот, повышены надбавки за стаж и вредность.' },
+    { id: 'n2', title: 'Открыт приём заявок на путёвки', date: '2026-04-15', desc: 'Подача документов на летний детский отдых — до 30 апреля.' },
+    { id: 'n3', title: 'Выиграно дело о незаконном увольнении', date: '2026-04-02', desc: 'Юрист профсоюза добился восстановления члена организации на работе с выплатой компенсации.' },
+  ];
+
+  // ---------- LocalStorage helpers ----------
+  const LS = {
+    get(key, fallback) {
+      try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
+      catch(e) { return fallback; }
+    },
+    set(key, val) { localStorage.setItem(key, JSON.stringify(val)); }
+  };
+  if (!localStorage.getItem('vatp_events')) LS.set('vatp_events', seedEvents);
+  if (!localStorage.getItem('vatp_kids')) LS.set('vatp_kids', seedKids);
+  if (!localStorage.getItem('vatp_news')) LS.set('vatp_news', seedNews);
+  if (!localStorage.getItem('vatp_apps')) LS.set('vatp_apps', []);
+  if (!localStorage.getItem('vatp_admin')) LS.set('vatp_admin', { login: 'admin', password: 'admin' });
+
+  // ---------- Routing ----------
+  const pages = ['home','about','members','kids','events','join','contacts','admin'];
+  function setRoute() {
+    const raw = (location.hash || '#home').replace(/^#/, '');
+    const [route, sub] = raw.split('/');
+    const target = pages.includes(route) ? route : 'home';
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page-' + target).classList.add('active');
+    document.querySelectorAll('.nav-link[data-route]').forEach(l => l.classList.toggle('active', l.dataset.route === target));
+    // close mobile menu
+    document.getElementById('primaryNav').classList.remove('open');
+    document.getElementById('burger').setAttribute('aria-expanded', 'false');
+    // jump to anchor inside section
+    if (sub) {
+      setTimeout(() => {
+        const el = document.getElementById(sub);
+        if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 100, behavior: 'smooth' });
+      }, 60);
+    } else {
+      window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+    }
+    // page-specific renders
+    if (target === 'admin') renderAdmin();
+    if (target === 'events') renderEvents();
+    if (target === 'kids') renderKids();
+    if (target === 'home') renderHome();
+    // re-arm reveal
+    observeReveal();
+  }
+  window.addEventListener('hashchange', setRoute);
+
+  // burger
+  const burger = document.getElementById('burger');
+  burger.addEventListener('click', () => {
+    const nav = document.getElementById('primaryNav');
+    const open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', String(open));
+  });
+  document.querySelectorAll('.has-submenu > .nav-link').forEach(a => {
+    a.addEventListener('click', (e) => {
+      if (window.innerWidth <= 980) { e.preventDefault(); a.parentElement.classList.toggle('open'); }
+    });
+  });
+
+  // ---------- Render: HOME ----------
+  function renderHome() {
+    const events = LS.get('vatp_events', []).filter(e => !e.archived).slice(0, 3);
+    const kids = LS.get('vatp_kids', []).slice(0, 0);
+    const offers = [...events];
+    document.getElementById('homeOffers').innerHTML = offers.map(card => offerCard(card)).join('');
+    const news = LS.get('vatp_news', []).slice(0, 3);
+    document.getElementById('homeNews').innerHTML = news.map(n => newsCard(n)).join('');
+    animateCounts();
+  }
+  function offerCard(e) {
+    const cat = e.cat || 'kids';
+    const catLabel = ({sport:'Спорт',culture:'Культура',edu:'Обучение',social:'Соц. помощь',kids:'Путёвка'})[cat] || 'Событие';
+    const placeholder = ({sport:'[спортивное событие]',culture:'[культурное событие]',edu:'[обучение]',social:'[соц. акция]',kids:'[детский отдых]'})[cat];
+    return `<div class="card reveal">
+      <div class="card-media ${cat}"><div class="label">${placeholder}</div></div>
+      <div class="card-body">
+        <div class="card-meta"><span class="pill ${cat}">${catLabel}</span><span>${formatDate(e.date)}</span></div>
+        <h3>${escapeHtml(e.title)}</h3>
+        <p>${escapeHtml(e.desc)}</p>
+        <div class="card-foot"><a href="#events" class="card-link">Подробнее →</a></div>
+      </div>
+    </div>`;
+  }
+  function newsCard(n) {
+    return `<div class="card reveal">
+      <div class="card-media"><div class="label">[фото / новость]</div></div>
+      <div class="card-body">
+        <div class="card-meta"><span>${formatDate(n.date)}</span></div>
+        <h3>${escapeHtml(n.title)}</h3>
+        <p>${escapeHtml(n.desc)}</p>
+      </div>
+    </div>`;
+  }
+
+  // ---------- Render: EVENTS ----------
+  let curFilter = 'all';
+  function renderEvents() {
+    const all = LS.get('vatp_events', []);
+    const active = all.filter(e => !e.archived && (curFilter === 'all' || e.cat === curFilter));
+    const archive = all.filter(e => e.archived);
+    document.getElementById('eventsList').innerHTML = active.length
+      ? active.map(offerCard).join('')
+      : `<p class="text-muted">В этой категории пока нет предстоящих событий.</p>`;
+    document.getElementById('eventsArchive').innerHTML = archive.map(offerCard).join('');
+  }
+  document.querySelectorAll('#eventFilters .filter-btn').forEach(b => {
+    b.addEventListener('click', () => {
+      document.querySelectorAll('#eventFilters .filter-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      curFilter = b.dataset.filter;
+      renderEvents();
+      observeReveal();
+    });
+  });
+
+  // ---------- Render: KIDS ----------
+  function renderKids() {
+    const list = LS.get('vatp_kids', []);
+    document.getElementById('kidsList').innerHTML = list.map(k => `
+      <div class="card reveal">
+        <div class="card-media ${k.cat || 'kids'}"><div class="label">[фото лагеря / отдыха]</div></div>
+        <div class="card-body">
+          <div class="card-meta"><span class="pill kids">Путёвка</span><span>${escapeHtml(k.date)}</span></div>
+          <h3>${escapeHtml(k.title)}</h3>
+          <p>${escapeHtml(k.desc)}</p>
+          <div class="card-foot"><a href="#join" class="card-link">Подать заявку →</a></div>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  // ---------- Forms ----------
+  document.getElementById('joinForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const f = e.target;
+    const msg = document.getElementById('joinMsg');
+    if (!f.checkValidity()) {
+      msg.className = 'form-msg err';
+      msg.textContent = 'Заполните, пожалуйста, все обязательные поля и подтвердите согласие.';
+      return;
+    }
+    const apps = LS.get('vatp_apps', []);
+    apps.unshift({
+      id: 'app_' + Date.now(),
+      fio: f.fio.value, position: f.position.value, department: f.department.value,
+      phone: f.phone.value, email: f.email.value, birth: f.birth.value,
+      experience: f.experience.value,
+      submitted: new Date().toISOString(), status: 'new'
+    });
+    LS.set('vatp_apps', apps);
+    msg.className = 'form-msg ok';
+    msg.textContent = 'Заявка отправлена! Мы свяжемся с вами в течение 2 рабочих дней. Номер заявки сохранён в системе.';
+    f.reset();
+  });
+  document.getElementById('contactForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const msg = document.getElementById('contactMsg');
+    if (!e.target.checkValidity()) {
+      msg.className = 'form-msg err'; msg.textContent = 'Заполните, пожалуйста, все поля.'; return;
+    }
+    msg.className = 'form-msg ok';
+    msg.textContent = 'Спасибо! Мы получили ваше сообщение и ответим в ближайшее время.';
+    e.target.reset();
+  });
+
+  // ---------- Helpers ----------
+  function escapeHtml(s) { return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+  function formatDate(d) {
+    if (!d) return '';
+    const m = ['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'];
+    if (d.includes('–') || d.includes('-') && d.length > 10) return d;
+    const dt = new Date(d);
+    if (isNaN(dt)) return d;
+    return `${dt.getDate()} ${m[dt.getMonth()]} ${dt.getFullYear()}`;
+  }
+
+  // ---------- Reveal on scroll ----------
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add('shown'); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12 });
+  function observeReveal() {
+    document.querySelectorAll('.reveal:not(.shown)').forEach(el => io.observe(el));
+  }
+
+  // ---------- Counter animation ----------
+  function animateCounts() {
+    document.querySelectorAll('[data-count]').forEach(el => {
+      const target = +el.dataset.count;
+      const start = performance.now();
+      const dur = 1200;
+      const tick = (t) => {
+        const p = Math.min(1, (t - start) / dur);
+        el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+  }
+
+  // ====================== ADMIN ======================
+  let adminPage = 'apps';
+  let editing = null;
+
+  function isAuthed() { return sessionStorage.getItem('vatp_authed') === '1'; }
+
+  function renderAdmin() {
+    const shell = document.getElementById('adminShell');
+    if (!isAuthed()) {
+      shell.innerHTML = `
+        <div class="admin-login">
+          <form class="form-card" id="loginForm">
+            <h3 style="margin-top:0; text-align:center;">Вход в админ-панель</h3>
+            <p class="text-muted center" style="margin-bottom:24px">По умолчанию: <code>admin / admin</code></p>
+            <div class="field"><label>Логин</label><input name="login" type="text" required autocomplete="username" /></div>
+            <div class="field mt-2"><label>Пароль</label><input name="password" type="password" required autocomplete="current-password" /></div>
+            <button class="btn btn-primary mt-3" type="submit" style="width:100%; justify-content:center;">Войти</button>
+            <div class="form-msg" id="loginMsg"></div>
+          </form>
+        </div>`;
+      document.getElementById('loginForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const f = e.target;
+        const cred = LS.get('vatp_admin', { login: 'admin', password: 'admin' });
+        if (f.login.value === cred.login && f.password.value === cred.password) {
+          sessionStorage.setItem('vatp_authed', '1');
+          renderAdmin();
+        } else {
+          const m = document.getElementById('loginMsg');
+          m.className = 'form-msg err'; m.textContent = 'Неверный логин или пароль.';
+        }
+      });
+      return;
+    }
+
+    shell.innerHTML = `
+      <div class="admin-layout">
+        <aside class="admin-side">
+          <div class="who">Вы вошли как <strong style="color:#fff">admin</strong></div>
+          <nav class="admin-nav" id="adminNav">
+            <button data-p="apps">📋 Заявки</button>
+            <button data-p="events">📅 Мероприятия</button>
+            <button data-p="kids">🏖️ Путёвки</button>
+            <button data-p="news">📰 Новости</button>
+            <button data-p="settings">⚙️ Настройки</button>
+            <button data-p="logout" style="margin-top:auto; color:#ffb4b4">🚪 Выйти</button>
+          </nav>
+        </aside>
+        <main class="admin-main" id="adminMain"></main>
+      </div>
+      <div class="modal-back" id="modalBack"><div class="modal" id="modalBody"></div></div>
+    `;
+    document.querySelectorAll('#adminNav button').forEach(b => {
+      b.addEventListener('click', () => {
+        if (b.dataset.p === 'logout') { sessionStorage.removeItem('vatp_authed'); renderAdmin(); return; }
+        adminPage = b.dataset.p; renderAdminMain();
+      });
+    });
+    renderAdminMain();
+  }
+
+  function renderAdminMain() {
+    document.querySelectorAll('#adminNav button').forEach(b => b.classList.toggle('active', b.dataset.p === adminPage));
+    const main = document.getElementById('adminMain');
+    if (adminPage === 'apps') return renderAdminApps(main);
+    if (adminPage === 'events') return renderAdminItems(main, 'vatp_events', 'Мероприятия', true);
+    if (adminPage === 'kids') return renderAdminItems(main, 'vatp_kids', 'Путёвки', false);
+    if (adminPage === 'news') return renderAdminNews(main);
+    if (adminPage === 'settings') return renderAdminSettings(main);
+  }
+
+  function renderAdminApps(main) {
+    const apps = LS.get('vatp_apps', []);
+    main.innerHTML = `
+      <div class="admin-h">
+        <h2>Заявки на вступление <span class="text-muted" style="font-weight:400; font-size:16px">· всего ${apps.length}</span></h2>
+        <div class="row">
+          <button class="btn btn-ghost btn-sm" id="exportCsv">⬇ Экспорт в CSV</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>ФИО</th><th>Должность</th><th>Подразделение</th><th>Телефон</th><th>Подана</th><th>Статус</th><th></th></tr></thead>
+          <tbody>${apps.length ? apps.map(a => `
+            <tr>
+              <td><strong>${escapeHtml(a.fio)}</strong><div class="text-muted" style="font-size:12px">${escapeHtml(a.email || '—')}</div></td>
+              <td>${escapeHtml(a.position)}</td>
+              <td>${escapeHtml(a.department)}</td>
+              <td>${escapeHtml(a.phone)}</td>
+              <td>${new Date(a.submitted).toLocaleDateString('ru-RU')}</td>
+              <td>
+                <select class="status-sel" data-id="${a.id}" style="padding:6px 10px; border-radius:8px; border:1px solid var(--border); font-size:13px;">
+                  <option value="new" ${a.status==='new'?'selected':''}>Новая</option>
+                  <option value="progress" ${a.status==='progress'?'selected':''}>В обработке</option>
+                  <option value="accepted" ${a.status==='accepted'?'selected':''}>Принята</option>
+                  <option value="rejected" ${a.status==='rejected'?'selected':''}>Отклонена</option>
+                </select>
+              </td>
+              <td><div class="row-actions">
+                <button class="icon-btn danger" data-del-app="${a.id}" title="Удалить">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></svg>
+                </button>
+              </div></td>
+            </tr>`).join('') : `<tr><td colspan="7" style="padding: 40px; text-align:center;" class="text-muted">Пока нет заявок. Они появятся здесь после отправки анкеты со страницы «Вступить».</td></tr>`}
+          </tbody>
+        </table>
+      </div>
+    `;
+    document.getElementById('exportCsv').addEventListener('click', () => {
+      const rows = [['ФИО','Должность','Подразделение','Телефон','Email','Дата рождения','Стаж','Подана','Статус']];
+      apps.forEach(a => rows.push([a.fio,a.position,a.department,a.phone,a.email||'',a.birth||'',a.experience||'',new Date(a.submitted).toLocaleString('ru-RU'),a.status]));
+      const csv = '\uFEFF' + rows.map(r => r.map(c => `"${String(c).replace(/"/g,'""')}"`).join(';')).join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href = url; a.download = 'vatp_applications.csv'; a.click();
+      URL.revokeObjectURL(url);
+    });
+    document.querySelectorAll('.status-sel').forEach(s => {
+      s.addEventListener('change', () => {
+        const list = LS.get('vatp_apps', []);
+        const it = list.find(x => x.id === s.dataset.id); if (!it) return;
+        it.status = s.value; LS.set('vatp_apps', list); renderAdminApps(main);
+      });
+    });
+    document.querySelectorAll('[data-del-app]').forEach(b => {
+      b.addEventListener('click', () => {
+        if (!confirm('Удалить заявку без возможности восстановления?')) return;
+        const list = LS.get('vatp_apps', []).filter(x => x.id !== b.dataset.delApp);
+        LS.set('vatp_apps', list); renderAdminApps(main);
+      });
+    });
+  }
+
+  function renderAdminItems(main, key, title, withCategory) {
+    const items = LS.get(key, []);
+    main.innerHTML = `
+      <div class="admin-h">
+        <h2>${title} <span class="text-muted" style="font-weight:400; font-size:16px">· ${items.length}</span></h2>
+        <button class="btn btn-primary btn-sm" id="addBtn">+ Добавить</button>
+      </div>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>Название</th><th>Дата</th>${withCategory?'<th>Категория</th>':''}<th>Описание</th><th>${withCategory?'Архив':''}</th><th></th></tr></thead>
+          <tbody>${items.length ? items.map(it => `
+            <tr>
+              <td><strong>${escapeHtml(it.title)}</strong></td>
+              <td>${escapeHtml(it.date)}</td>
+              ${withCategory?`<td><span class="pill ${it.cat}" style="padding:3px 10px; border-radius:999px; font-size:12px; background:var(--bg-soft); color:var(--primary)">${escapeHtml(it.cat||'')}</span></td>`:''}
+              <td class="text-muted" style="max-width: 320px;">${escapeHtml((it.desc||'').slice(0,90))}${(it.desc||'').length>90?'…':''}</td>
+              <td>${withCategory?(it.archived?'<span class="status accepted">архив</span>':'<span class="status new">активно</span>'):''}</td>
+              <td><div class="row-actions">
+                <button class="icon-btn" data-edit="${it.id}" title="Редактировать"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
+                <button class="icon-btn danger" data-del="${it.id}" title="Удалить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></svg></button>
+              </div></td>
+            </tr>`).join('') : `<tr><td colspan="${withCategory?6:5}" style="padding:40px; text-align:center" class="text-muted">Записей нет. Нажмите «Добавить».</td></tr>`}
+          </tbody>
+        </table>
+      </div>
+    `;
+    document.getElementById('addBtn').addEventListener('click', () => openItemModal(key, withCategory, null));
+    document.querySelectorAll('[data-edit]').forEach(b => b.addEventListener('click', () => openItemModal(key, withCategory, b.dataset.edit)));
+    document.querySelectorAll('[data-del]').forEach(b => b.addEventListener('click', () => {
+      if (!confirm('Удалить запись?')) return;
+      const list = LS.get(key, []).filter(x => x.id !== b.dataset.del);
+      LS.set(key, list); renderAdminItems(main, key, title, withCategory);
+    }));
+  }
+
+  function openItemModal(key, withCategory, id) {
+    const list = LS.get(key, []);
+    const item = id ? list.find(x => x.id === id) : { id: 'it_' + Date.now(), title:'', date:'', cat:'sport', desc:'', archived:false };
+    const body = document.getElementById('modalBody');
+    body.innerHTML = `
+      <h3>${id?'Редактировать':'Добавить'} запись</h3>
+      <form id="itemForm">
+        <div class="field"><label>Название</label><input name="title" value="${escapeHtml(item.title)}" required /></div>
+        <div class="field mt-2"><label>Дата (или период)</label><input name="date" value="${escapeHtml(item.date)}" placeholder="2026-06-12 или 2026-06-10 – 06-30" required /></div>
+        ${withCategory?`
+          <div class="field mt-2"><label>Категория</label>
+            <select name="cat">
+              <option value="sport" ${item.cat==='sport'?'selected':''}>Спорт</option>
+              <option value="culture" ${item.cat==='culture'?'selected':''}>Культура</option>
+              <option value="edu" ${item.cat==='edu'?'selected':''}>Обучение</option>
+              <option value="social" ${item.cat==='social'?'selected':''}>Соц. помощь</option>
+              <option value="kids" ${item.cat==='kids'?'selected':''}>Путёвка</option>
+            </select>
+          </div>
+          <label class="checkbox mt-2"><input type="checkbox" name="archived" ${item.archived?'checked':''} /><span>В архив (прошедшее)</span></label>
+        `:`
+          <div class="field mt-2"><label>Категория визуала</label>
+            <select name="cat">
+              <option value="kids" ${item.cat==='kids'?'selected':''}>Дети</option>
+              <option value="sport" ${item.cat==='sport'?'selected':''}>Спорт</option>
+              <option value="culture" ${item.cat==='culture'?'selected':''}>Культура</option>
+              <option value="edu" ${item.cat==='edu'?'selected':''}>Обучение</option>
+            </select>
+          </div>
+        `}
+        <div class="field mt-2"><label>Описание</label><textarea name="desc" rows="4" required>${escapeHtml(item.desc)}</textarea></div>
+        <div class="row mt-3">
+          <button class="btn btn-primary" type="submit">Сохранить</button>
+          <button class="btn btn-ghost" type="button" id="closeModal">Отмена</button>
+        </div>
+      </form>
+    `;
+    document.getElementById('modalBack').classList.add('open');
+    document.getElementById('closeModal').addEventListener('click', () => document.getElementById('modalBack').classList.remove('open'));
+    document.getElementById('modalBack').addEventListener('click', (e) => { if (e.target.id === 'modalBack') e.currentTarget.classList.remove('open'); });
+    document.getElementById('itemForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const f = e.target;
+      const updated = { ...item, title: f.title.value, date: f.date.value, desc: f.desc.value, cat: f.cat.value };
+      if (withCategory) updated.archived = f.archived.checked;
+      const list2 = LS.get(key, []);
+      const idx = list2.findIndex(x => x.id === item.id);
+      if (idx >= 0) list2[idx] = updated; else list2.unshift(updated);
+      LS.set(key, list2);
+      document.getElementById('modalBack').classList.remove('open');
+      renderAdminMain();
+    });
+  }
+
+  function renderAdminNews(main) {
+    const items = LS.get('vatp_news', []);
+    main.innerHTML = `
+      <div class="admin-h">
+        <h2>Новости главной страницы <span class="text-muted" style="font-weight:400; font-size:16px">· ${items.length}</span></h2>
+        <button class="btn btn-primary btn-sm" id="addNews">+ Добавить</button>
+      </div>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>Заголовок</th><th>Дата</th><th>Текст</th><th></th></tr></thead>
+          <tbody>${items.length ? items.map(n => `
+            <tr>
+              <td><strong>${escapeHtml(n.title)}</strong></td>
+              <td>${escapeHtml(n.date)}</td>
+              <td class="text-muted" style="max-width:400px">${escapeHtml((n.desc||'').slice(0,100))}${(n.desc||'').length>100?'…':''}</td>
+              <td><div class="row-actions">
+                <button class="icon-btn" data-edit-n="${n.id}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
+                <button class="icon-btn danger" data-del-n="${n.id}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+              </div></td>
+            </tr>`).join('') : `<tr><td colspan="4" style="padding:40px;text-align:center" class="text-muted">Новостей нет.</td></tr>`}
+          </tbody>
+        </table>
+      </div>
+    `;
+    document.getElementById('addNews').addEventListener('click', () => openNewsModal(null));
+    document.querySelectorAll('[data-edit-n]').forEach(b => b.addEventListener('click', () => openNewsModal(b.dataset.editN)));
+    document.querySelectorAll('[data-del-n]').forEach(b => b.addEventListener('click', () => {
+      if (!confirm('Удалить новость?')) return;
+      LS.set('vatp_news', LS.get('vatp_news', []).filter(x => x.id !== b.dataset.delN));
+      renderAdminNews(main);
+    }));
+  }
+  function openNewsModal(id) {
+    const list = LS.get('vatp_news', []);
+    const item = id ? list.find(x => x.id === id) : { id: 'n_' + Date.now(), title:'', date:'', desc:'' };
+    const body = document.getElementById('modalBody');
+    body.innerHTML = `
+      <h3>${id?'Редактировать':'Добавить'} новость</h3>
+      <form id="newsForm">
+        <div class="field"><label>Заголовок</label><input name="title" value="${escapeHtml(item.title)}" required /></div>
+        <div class="field mt-2"><label>Дата</label><input name="date" value="${escapeHtml(item.date)}" required type="date" /></div>
+        <div class="field mt-2"><label>Текст</label><textarea name="desc" rows="5" required>${escapeHtml(item.desc)}</textarea></div>
+        <div class="row mt-3">
+          <button class="btn btn-primary" type="submit">Сохранить</button>
+          <button class="btn btn-ghost" type="button" id="closeModalN">Отмена</button>
+        </div>
+      </form>`;
+    document.getElementById('modalBack').classList.add('open');
+    document.getElementById('closeModalN').addEventListener('click', () => document.getElementById('modalBack').classList.remove('open'));
+    document.getElementById('newsForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const f = e.target;
+      const upd = { ...item, title: f.title.value, date: f.date.value, desc: f.desc.value };
+      const list2 = LS.get('vatp_news', []);
+      const idx = list2.findIndex(x => x.id === item.id);
+      if (idx >= 0) list2[idx] = upd; else list2.unshift(upd);
+      LS.set('vatp_news', list2);
+      document.getElementById('modalBack').classList.remove('open');
+      renderAdminNews(document.getElementById('adminMain'));
+    });
+  }
+
+  function renderAdminSettings(main) {
+    const cred = LS.get('vatp_admin', { login:'admin', password:'admin' });
+    main.innerHTML = `
+      <div class="admin-h"><h2>Настройки</h2></div>
+      <div class="form-card" style="max-width: 520px;">
+        <h3 style="margin-top:0">Учётные данные администратора</h3>
+        <form id="credForm">
+          <div class="field"><label>Логин</label><input name="login" value="${escapeHtml(cred.login)}" required /></div>
+          <div class="field mt-2"><label>Новый пароль</label><input name="password" type="text" value="${escapeHtml(cred.password)}" required /></div>
+          <button class="btn btn-primary mt-3" type="submit">Сохранить</button>
+          <div class="form-msg" id="credMsg"></div>
+        </form>
+      </div>
+      <div class="form-card mt-3" style="max-width: 520px; margin-top: 24px;">
+        <h3 style="margin-top:0">Опасная зона</h3>
+        <p class="text-muted">Полный сброс данных: заявки, мероприятия, путёвки, новости.</p>
+        <button class="btn btn-ghost" id="resetAll" style="border-color:var(--danger); color:var(--danger)">Сбросить все данные</button>
+      </div>`;
+    document.getElementById('credForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      LS.set('vatp_admin', { login: e.target.login.value, password: e.target.password.value });
+      const m = document.getElementById('credMsg'); m.className = 'form-msg ok'; m.textContent = 'Учётные данные обновлены.';
+    });
+    document.getElementById('resetAll').addEventListener('click', () => {
+      if (!confirm('Удалить ВСЕ данные сайта? Действие необратимо.')) return;
+      ['vatp_events','vatp_kids','vatp_news','vatp_apps'].forEach(k => localStorage.removeItem(k));
+      location.reload();
+    });
+  }
+
+  // ---------- init ----------
+  setRoute();
+  observeReveal();
+})();
+</script>
+
+</body>
+</html>
